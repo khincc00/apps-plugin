@@ -1,0 +1,25 @@
+KHIN VOICE 5.0 - CARA INSTALL DI WINDOWS
+
+Syarat: Windows 10 atau 11, 64-bit.
+
+1. Jalankan "Khin Voice-5.0.0-Windows-Setup.exe".
+   Bila muncul "Windows protected your PC", klik "More info" lalu "Run anyway".
+2. Klik "Yes" saat Windows meminta izin administrator, lalu ikuti langkahnya.
+3. Buka Khin Voice dari Desktop atau menu Start.
+4. Pertama kali dibuka, muncul layar Aktivasi. Masukkan license key
+   (format XXXX-XXXX-XXXX-XXXX), lalu klik Aktifkan. Komputer harus tersambung internet.
+5. Bila Windows bertanya izin mikrofon, pilih Izinkan. Kalau mic tidak terdengar:
+   Settings > Privacy & security > Microphone > nyalakan "Let desktop apps access your microphone".
+
+Tentang lisensi:
+- Satu key hanya berlaku untuk satu komputer. Key otomatis terkunci ke komputer pertama yang mengaktifkannya.
+- Ganti komputer / instal ulang Windows? Hubungi penjual dan sebutkan key kamu supaya key-nya di-reset.
+- Lisensi dicek ulang secara online saat app dibuka. Tanpa internet, app tetap bisa dipakai
+  sampai 7 hari sejak pengecekan terakhir yang berhasil.
+
+Setelah app terbuka, isi API key di panel (bagian API key):
+- Gemini: https://aistudio.google.com/apikey
+- Groq (awalan gsk_): https://console.groq.com
+Isi username TikTok di bagian Connection.
+
+Uninstall: Settings > Apps > Khin Voice. Lisensi dan setelan (di %APPDATA%\Khin Voice) tidak ikut terhapus.
