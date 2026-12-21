@@ -40,7 +40,7 @@ plugins/
 | Audio · MG Designs | MG Pro Comp | 1.0.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-pro-comp-v1.0.1) |
 | Audio · MG Designs | MG Tape Saturation | 0.4.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-tape-saturation-v0.4.1) |
 | Audio · MG Designs | MG VU Meter | 1.1.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-vu-meter-v1.1.1) |
-| Audio · RIMA | RIMA Plugins (RIMA MUSIC, RIMA SING) | 2.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-plugins-v2.0.0) |
+| Audio · RIMA | RIMA Plugins (RIMA MUSIC, RIMA SING) | 2.0.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-plugins-v2.0.1) |
 | OBS | Reference Color Match | 1.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/reference-color-match-v1.0.0) |
 
 ## Catatan
