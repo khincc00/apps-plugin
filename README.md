@@ -21,7 +21,7 @@ plugins/
 |---|---|---|---|---|
 | Audio | Khin Voice | 5.0.0 | macOS (Apple Silicon) | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khin-voice-v5.0.0) |
 | Audio | Digital Audio Hub + AVHub Driver | 3.0.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/digital-audio-hub-v3.0.0) |
-| Audio | RIMA STUDIO | 2.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-studio-v2.0) |
+| Audio | RIMA STUDIO | 2.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-studio-v2.0) |
 | Video / VTuber | Bapak VTuber (1 karakter) | 9.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/bapak-vtuber-v9.0) |
 | Video / VTuber | KHINSTUDIO VTuber (2 karakter) | 1.1 | macOS (Apple Silicon) | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khinstudio-vtuber-v1.1) |
 | Video | Pop Up Bridge (overlay komentar live YouTube & TikTok) | 0.1.0 | macOS (Apple Silicon) · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/pop-up-bridge-v0.1.0) |

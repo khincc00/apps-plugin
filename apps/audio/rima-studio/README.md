@@ -1,8 +1,12 @@
 # RIMA STUDIO 2.0
 
 - **Kategori:** App · Audio
-- **Platform:** macOS
+- **Platform:** macOS · Windows 10/11 (64-bit)
 - **Download:** [rima-studio-v2.0](https://github.com/khincc00/apps-plugin/releases/tag/rima-studio-v2.0)
 
 ## File installer
-- `RIMA-STUDIO-2.0.dmg`
+- `RIMA-STUDIO-2.0.dmg` (macOS, dinotarisasi Apple)
+- `RIMA-STUDIO-2.0-Windows-Setup.exe` (Windows)
+
+## Lisensi
+License key dimasukkan sekali per komputer (butuh internet hanya saat itu). 1 key = 1 komputer, Mac atau Windows.
