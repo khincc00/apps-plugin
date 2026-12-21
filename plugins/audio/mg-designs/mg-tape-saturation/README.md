@@ -1,9 +1,9 @@
-# MG Tape Saturation 0.4.0
+# MG Tape Saturation 0.4.1
 
 - **Kategori:** Plugin · Audio (MG Designs)
 - **Platform:** macOS (AU/VST3) · Windows (VST3)
-- **Download:** [mg-tape-saturation-v0.4.0](https://github.com/khincc00/apps-plugin/releases/tag/mg-tape-saturation-v0.4.0)
+- **Download:** [mg-tape-saturation-v0.4.1](https://github.com/khincc00/apps-plugin/releases/tag/mg-tape-saturation-v0.4.1)
 
 ## File installer
-- `macos/MG-TAPE-SATURATION-0.4.0-macOS.zip`
-- `windows/MG TAPE SATURATION-0.4.0-Windows.zip`
+- `macos/MG-TAPE-SATURATION-0.4.1-macOS.zip`
+- `windows/MG TAPE SATURATION-0.4.1-Windows.zip`
