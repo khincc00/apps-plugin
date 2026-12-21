@@ -8,7 +8,7 @@ Installer tersedia di halaman **[Releases](https://github.com/khincc00/apps-plug
 ```
 apps/
   audio/   khin-voice · digital-audio-hub · rima-studio
-  video/   bapak-vtuber · webcam-setting
+  video/   bapak-vtuber · khinstudio-vtuber · webcam-setting
 plugins/
   audio/mg-designs/   9 plugin AU/VST3 (macOS + Windows)
   audio/rima-plugins/ RIMA MUSIC & RIMA SING
@@ -22,7 +22,8 @@ plugins/
 | Audio | Khin Voice | 5.0.0 | macOS (Apple Silicon) | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khin-voice-v5.0.0) |
 | Audio | Digital Audio Hub + AVHub Driver | 3.0.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/digital-audio-hub-v3.0.0) |
 | Audio | RIMA STUDIO | 2.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-studio-v2.0) |
-| Video / VTuber | Bapak VTuber | 9.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/bapak-vtuber-v9.0) |
+| Video / VTuber | Bapak VTuber (1 karakter) | 9.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/bapak-vtuber-v9.0) |
+| Video / VTuber | KHINSTUDIO VTuber (2 karakter) | 1.1 | macOS (Apple Silicon) | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khinstudio-vtuber-v1.1) |
 | Video | Webcam Setting | 1.1.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/webcam-setting-v1.1.0) |
 
 ## Plugins
