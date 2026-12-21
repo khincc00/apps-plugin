@@ -1,0 +1,21 @@
+KHIN VOICE 5.0 - CARA INSTALL DI MAC
+
+Syarat: Mac dengan chip Apple (M1, M2, M3, dst) dan macOS 13 Ventura atau lebih baru.
+
+1. Buka file "Khin Voice-5.0.0-arm64.dmg".
+2. Seret "Khin Voice" ke folder Applications.
+3. Buka Khin Voice dari folder Applications.
+4. Pertama kali dibuka, muncul layar Aktivasi. Masukkan license key
+   (format XXXX-XXXX-XXXX-XXXX), lalu klik Aktifkan. Mac harus tersambung internet.
+5. macOS akan minta izin mic. Pilih Izinkan.
+
+Tentang lisensi:
+- Satu key hanya berlaku untuk satu Mac. Key otomatis terkunci ke Mac pertama yang mengaktifkannya.
+- Ganti Mac? Hubungi penjual dan sebutkan key kamu supaya key-nya di-reset.
+- Lisensi dicek ulang secara online saat app dibuka. Tanpa internet, app tetap bisa dipakai
+  sampai 7 hari sejak pengecekan terakhir yang berhasil.
+
+Setelah app terbuka, isi API key di panel (bagian API key):
+- Gemini: https://aistudio.google.com/apikey
+- Groq (awalan gsk_): https://console.groq.com
+Isi username TikTok di bagian Connection.

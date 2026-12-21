@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# Installer biner -> diunggah ke GitHub Releases, bukan ke git
+*.dmg
+*.pkg
+*.exe
+*.zip
+
+# Internal / jangan di-push
+_internal/
+**/INFO-BUILD.txt

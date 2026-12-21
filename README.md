@@ -1,0 +1,47 @@
+# Apps & Plugins — KHIN Studio
+
+Kumpulan aplikasi dan plugin siap install, dikelompokkan per jenis (**apps** / **plugins**) dan kategori.
+Installer tersedia di halaman **[Releases](https://github.com/khincc00/apps-plugin/releases)** — satu release per produk.
+
+## Struktur
+
+```
+apps/
+  audio/   khin-voice · digital-audio-hub · rima-studio
+  video/   bapak-vtuber · webcam-setting
+plugins/
+  audio/mg-designs/   9 plugin AU/VST3 (macOS + Windows)
+  audio/rima-plugins/ RIMA MUSIC & RIMA SING
+  obs/reference-color-match/
+```
+
+## Apps
+
+| Kategori | Produk | Versi | Platform | Download |
+|---|---|---|---|---|
+| Audio | Khin Voice | 5.0.0 | macOS (Apple Silicon) | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khin-voice-v5.0.0) |
+| Audio | Digital Audio Hub + AVHub Driver | 3.0.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/digital-audio-hub-v3.0.0) |
+| Audio | RIMA STUDIO | 2.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-studio-v2.0) |
+| Video / VTuber | Bapak VTuber | 9.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/bapak-vtuber-v9.0) |
+| Video | Webcam Setting | 1.1.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/webcam-setting-v1.1.0) |
+
+## Plugins
+
+| Kategori | Plugin | Versi | Platform | Download |
+|---|---|---|---|---|
+| Audio · MG Designs | Magical EQ | 1.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/magical-eq-v1.0.0) |
+| Audio · MG Designs | MG Designs EQ | 1.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-designs-eq-v1.0.0) |
+| Audio · MG Designs | MG Designs JA-192 | 1.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-designs-ja-192-v1.0.0) |
+| Audio · MG Designs | MG Designs Limiter | 1.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-designs-limiter-v1.0.0) |
+| Audio · MG Designs | MG Designs Magical Masking | 1.1.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-designs-magical-masking-v1.1.1) |
+| Audio · MG Designs | MG Plate Reverb | 1.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-plate-reverb-v1.0.0) |
+| Audio · MG Designs | MG Pro Comp | 1.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-pro-comp-v1.0.0) |
+| Audio · MG Designs | MG Tape Saturation | 0.4.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-tape-saturation-v0.4.0) |
+| Audio · MG Designs | MG VU Meter | 1.1.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-vu-meter-v1.1.0) |
+| Audio · RIMA | RIMA Plugins (RIMA MUSIC, RIMA SING) | 2.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-plugins-v2.0.0) |
+| OBS | Reference Color Match | 1.0.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/reference-color-match-v1.0.0) |
+
+## Catatan
+
+- Plugin MG Designs dan Khin Voice memerlukan **license key** untuk aktivasi.
+- Plugin audio macOS: AU + VST3 (Universal). Windows: VST3.
