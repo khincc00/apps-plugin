@@ -8,7 +8,7 @@ Installer tersedia di halaman **[Releases](https://github.com/khincc00/apps-plug
 ```
 apps/
   audio/   khin-voice · digital-audio-hub · rima-studio
-  video/   bapak-vtuber · khinstudio-vtuber · webcam-setting
+  video/   bapak-vtuber · khinstudio-vtuber · pop-up-bridge · webcam-setting
 plugins/
   audio/mg-designs/   9 plugin AU/VST3 (macOS + Windows)
   audio/rima-plugins/ RIMA MUSIC & RIMA SING
@@ -24,6 +24,7 @@ plugins/
 | Audio | RIMA STUDIO | 2.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-studio-v2.0) |
 | Video / VTuber | Bapak VTuber (1 karakter) | 9.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/bapak-vtuber-v9.0) |
 | Video / VTuber | KHINSTUDIO VTuber (2 karakter) | 1.1 | macOS (Apple Silicon) | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khinstudio-vtuber-v1.1) |
+| Video | Pop Up Bridge (overlay komentar live YouTube & TikTok) | 0.1.0 | macOS (Apple Silicon) · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/pop-up-bridge-v0.1.0) |
 | Video | Webcam Setting | 1.1.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/webcam-setting-v1.1.0) |
 
 ## Plugins
@@ -44,5 +45,5 @@ plugins/
 
 ## Catatan
 
-- Plugin MG Designs dan Khin Voice memerlukan **license key** untuk aktivasi.
+- Plugin MG Designs, Khin Voice, dan Pop Up Bridge memerlukan **license key** untuk aktivasi.
 - Plugin audio macOS: AU + VST3 (Universal). Windows: VST3.
