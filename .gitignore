@@ -7,6 +7,7 @@
 *.pkg
 *.exe
 *.zip
+*.apk
 
 # Internal / jangan di-push
 _internal/
