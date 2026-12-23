@@ -10,7 +10,7 @@ apps/
   audio/   khin-voice · digital-audio-hub · ps22-link · rima-studio
   video/   bapak-vtuber · khinstudio-vtuber · pop-up-bridge · virtual-launchpad · webcam-setting
 plugins/
-  audio/mg-designs/   9 plugin AU/VST3 (macOS + Windows)
+  audio/mg-designs/   10 plugin AU/VST3 (macOS + Windows)
   audio/rima-plugins/ RIMA MUSIC & RIMA SING
   obs/reference-color-match/
 ```
@@ -39,6 +39,7 @@ plugins/
 | Audio · MG Designs | MG Designs Limiter | 1.0.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-designs-limiter-v1.0.1) |
 | Audio · MG Designs | MG Designs Magical Masking | 1.1.2 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-designs-magical-masking-v1.1.2) |
 | Audio · MG Designs | MG Plate Reverb | 1.0.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-plate-reverb-v1.0.1) |
+| Audio · MG Designs | MG PURE NR (noise suppressor vokal) | 0.2.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-pure-nr-v0.2.0) |
 | Audio · MG Designs | MG Pro Comp | 1.0.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-pro-comp-v1.0.1) |
 | Audio · MG Designs | MG Tape Saturation | 0.4.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-tape-saturation-v0.4.1) |
 | Audio · MG Designs | MG VU Meter | 1.1.1 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/mg-vu-meter-v1.1.1) |
