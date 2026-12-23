@@ -21,7 +21,7 @@ plugins/
 |---|---|---|---|---|
 | Audio | Khin Voice | 5.0.0 | macOS (Apple Silicon) · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khin-voice-v5.0.0) |
 | Audio | Digital Audio Hub + AVHub Driver | 3.0.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/digital-audio-hub-v3.0.0) |
-| Audio | PS22 Link (audio Mac + mic ke HP lewat Maono PS22) | 1.0.0 | macOS 14.4+ (Apple Silicon) | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/ps22-link-v1.0.0) |
+| Audio | PS22 Link (audio Mac + mic ke HP lewat Maono PS22) | 1.0.1 | macOS 14.4+ (Apple Silicon) | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/ps22-link-v1.0.1) |
 | Audio | RIMA STUDIO | 2.0 | macOS · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/rima-studio-v2.0) |
 | Video / VTuber | Bapak VTuber (1 karakter) | 9.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/bapak-vtuber-v9.0) |
 | Video / VTuber | KHINSTUDIO VTuber (2 karakter) | 1.1.2 | macOS (Apple Silicon) · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khinstudio-vtuber-v1.1.2) |

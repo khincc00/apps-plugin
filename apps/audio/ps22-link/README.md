@@ -1,14 +1,19 @@
-# PS22 Link 1.0.0
+# PS22 Link 1.0.1
 
 - **Kategori:** App · Audio
 - **Platform:** macOS 14.4+ (Apple Silicon)
-- **Download:** [ps22-link-v1.0.0](https://github.com/khincc00/apps-plugin/releases/tag/ps22-link-v1.0.0)
+- **Download:** [ps22-link-v1.0.1](https://github.com/khincc00/apps-plugin/releases/tag/ps22-link-v1.0.1)
 
 Aplikasi Mac untuk Maono PS22: mengirim audio Mac dan mic ke HP lewat port USB-C OTG di belakang PS22.
 Mixer 3 kanal (Mic 1, Mic 2, Audio Mac) dengan level ke HP dan tes stereo.
 
+## Yang baru di 1.0.1
+- Pemakaian CPU turun dari 30-60% menjadi sekitar 5-8% saat mengirim ke HP.
+- Meter berhenti digambar saat hening atau saat jendela mixer ditutup.
+- License dari versi 1.0.0 tetap berlaku, tidak perlu aktivasi ulang.
+
 ## File installer
-- `PS22-Link-1.0.0.dmg` — signed Developer ID + notarized Apple
+- `PS22-Link-1.0.1.dmg` — signed Developer ID + notarized Apple
 
 ## Cara install
 1. Buka DMG, drag "PS22 Link" ke Applications.
