@@ -8,7 +8,7 @@ Installer tersedia di halaman **[Releases](https://github.com/khincc00/apps-plug
 ```
 apps/
   audio/   khin-voice · digital-audio-hub · ps22-link · rima-studio
-  video/   bapak-vtuber · khinstudio-vtuber · pop-up-bridge · virtual-launchpad · webcam-setting
+  video/   bapak-vtuber · khinstudio-vtuber · pop-up-bridge · streamover-studio · virtual-launchpad · webcam-setting
 plugins/
   audio/mg-designs/   10 plugin AU/VST3 (macOS + Windows)
   audio/rima-plugins/ RIMA MUSIC & RIMA SING
@@ -26,6 +26,7 @@ plugins/
 | Video / VTuber | Bapak VTuber (1 karakter) | 9.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/bapak-vtuber-v9.0) |
 | Video / VTuber | KHINSTUDIO VTuber (2 karakter) | 1.1.2 | macOS (Apple Silicon) · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/khinstudio-vtuber-v1.1.2) |
 | Video | Pop Up Bridge (overlay komentar live YouTube & TikTok) | 0.1.0 | macOS (Apple Silicon) · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/pop-up-bridge-v0.1.0) |
+| Video | Streamover Studio (live, rekam, chat TikTok & YouTube, kamera virtual, AI) | 0.4.0 | macOS 14.4+ (Apple Silicon) · Windows | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v0.4.0) |
 | Video | Virtual Launchpad (launchpad OBS + remote HP) | 1.1.0 | macOS (Apple Silicon) · Windows · Android | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/virtual-launchpad-v1.1.0) |
 | Video | Webcam Setting | 1.1.0 | macOS | [⬇ Download](https://github.com/khincc00/apps-plugin/releases/tag/webcam-setting-v1.1.0) |
 
@@ -48,5 +49,5 @@ plugins/
 
 ## Catatan
 
-- Plugin MG Designs, Khin Voice, Pop Up Bridge, Virtual Launchpad, dan PS22 Link memerlukan **license key** untuk aktivasi.
+- Plugin MG Designs, Khin Voice, Pop Up Bridge, Streamover Studio, Virtual Launchpad, dan PS22 Link memerlukan **license key** untuk aktivasi.
 - Plugin audio macOS: AU + VST3 (Universal). Windows: VST3.
