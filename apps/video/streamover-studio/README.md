@@ -1,21 +1,22 @@
-# Streamover Studio 0.5.0
+# Streamover Studio 0.6.0
 
 - **Kategori:** App · Video
 - **Platform:** macOS 14.4+ (Apple Silicon) · Windows 10/11 (64-bit)
-- **Download:** [streamover-studio-v0.5.0](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v0.5.0)
+- **Download:** [streamover-studio-v0.6.0](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v0.6.0)
 
 Satu aplikasi untuk live dan rekam: scene dan sumber, mixer dan efek suara, overlay, musik dari request penonton,
 riwayat chat **TikTok** dan **YouTube**, kamera virtual, dan AI yang ikut ngobrol. Semua panel bebas disusun.
 
 ## File installer
-- `StreamoverStudio-0.5.0-macOS.dmg`: signed Developer ID + notarized Apple
-- `StreamoverStudio-0.5.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
+- `StreamoverStudio-0.6.0-macOS.dmg`: signed Developer ID + notarized Apple
+- `StreamoverStudio-0.6.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
 
-## Baru di 0.5.0
-- **Coba gratis 1 hari** tanpa license key, sekali per komputer.
-- License key bisa berupa **langganan** (punya tanggal habis) atau selamanya. Perpanjangan memakai key yang sama.
-- Aplikasi mengingatkan mulai 7 hari sebelum langganan habis, lalu memberi tenggang 3 hari. Live atau rekam yang sedang berjalan tidak diputus.
-- License key selamanya yang sudah aktif di 0.4.0 tetap berlaku, tanpa aktivasi ulang.
+## Baru di 0.6.0
+- **Putar sumber**: kamera, layar, gambar, dan overlay bisa diputar bebas. Seret pegangan bulat di preview, geser slider **Putar** di Properti, atau ketik sudutnya.
+- **Tombol 90°** kiri dan kanan: kamera yang dipasang berdiri langsung memenuhi kanvas 9:16.
+- Tombol **Penuh** menutup sudut kosong saat sumbernya miring.
+- Area blur, sudut bulat, vinyet, dan posisi tersimpan ikut mengikuti putarannya.
+- Scene dan license dari versi sebelumnya tetap berlaku, tanpa aktivasi ulang.
 
 ## Cara install
 1. macOS: drag "Streamover Studio" ke Applications. Windows: jalankan Setup lalu ikuti langkahnya.
