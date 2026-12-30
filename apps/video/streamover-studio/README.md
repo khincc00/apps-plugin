@@ -1,21 +1,24 @@
-# Streamover Studio 0.6.0
+# Streamover Studio 1.0.0
 
 - **Kategori:** App · Video
 - **Platform:** macOS 14.4+ (Apple Silicon) · Windows 10/11 (64-bit)
-- **Download:** [streamover-studio-v0.6.0](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v0.6.0)
+- **Download:** [streamover-studio-v1.0.0](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v1.0.0)
 
 Satu aplikasi untuk live dan rekam: scene dan sumber, mixer dan efek suara, overlay, musik dari request penonton,
 riwayat chat **TikTok** dan **YouTube**, kamera virtual, dan AI yang ikut ngobrol. Semua panel bebas disusun.
 
 ## File installer
-- `StreamoverStudio-0.6.0-macOS.dmg`: signed Developer ID + notarized Apple
-- `StreamoverStudio-0.6.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
+- `StreamoverStudio-1.0.0-macOS.dmg`: signed Developer ID + notarized Apple
+- `StreamoverStudio-1.0.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
 
-## Baru di 0.6.0
-- **Putar sumber**: kamera, layar, gambar, dan overlay bisa diputar bebas. Seret pegangan bulat di preview, geser slider **Putar** di Properti, atau ketik sudutnya.
-- **Tombol 90°** kiri dan kanan: kamera yang dipasang berdiri langsung memenuhi kanvas 9:16.
-- Tombol **Penuh** menutup sudut kosong saat sumbernya miring.
-- Area blur, sudut bulat, vinyet, dan posisi tersimpan ikut mengikuti putarannya.
+## Baru di 1.0.0
+- **Sumber yang sama ikut setelannya**: kamera, layar, atau gambar yang ditambahkan lagi langsung memakai warna, LUT, dan cermin yang sudah ada. **Pisahkan** kalau ingin berbeda.
+- **Salin dan tempel** sumber, setelannya saja, atau posisi dan ukurannya saja.
+- **Grup sumber**: pindahkan, sembunyikan, atau kunci beberapa sumber sekaligus.
+- **Urutan scene dan sumber** bisa diseret atau digeser dengan tombol naik dan turun.
+- **Transisi scene lebih halus**, sejak perpindahan pertama.
+- **Windows**: tab Audio memakai panel Streamover Sing dan Streamover Music yang sama dengan versi Mac.
+- **Pilihan license**: coba gratis 1 hari, lalu key 1 hari, 1 minggu, 1 bulan, 1 tahun, atau selamanya.
 - Scene dan license dari versi sebelumnya tetap berlaku, tanpa aktivasi ulang.
 
 ## Cara install
