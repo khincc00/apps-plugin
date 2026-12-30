@@ -1,28 +1,27 @@
-# Streamover Studio 1.0.0
+# Streamover Studio 1.1.0
 
 - **Kategori:** App · Video
 - **Platform:** macOS 14.4+ (Apple Silicon) · Windows 10/11 (64-bit)
-- **Download:** [streamover-studio-v1.0.0](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v1.0.0)
+- **Download:** [streamover-studio-v1.1.0](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v1.1.0)
 
 Satu aplikasi untuk live dan rekam: scene dan sumber, mixer dan efek suara, overlay, musik dari request penonton,
 riwayat chat **TikTok** dan **YouTube**, kamera virtual, dan AI yang ikut ngobrol. Semua panel bebas disusun.
 
 ## File installer
-- `StreamoverStudio-1.0.0-macOS.dmg`: signed Developer ID + notarized Apple
-- `StreamoverStudio-1.0.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
+- `StreamoverStudio-1.1.0-macOS.dmg`: signed Developer ID + notarized Apple
+- `StreamoverStudio-1.1.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
 
-## Baru di 1.0.0
-- **Sumber yang sama ikut setelannya**: kamera, layar, gambar, atau overlay yang ditambahkan lagi langsung memakai warna, LUT, dan cermin yang sudah ada. **Pisahkan** kalau ingin berbeda.
-- **Salin dan tempel** sumber, setelannya saja, atau posisi dan ukurannya saja.
-- **Grup sumber**: pindahkan, sembunyikan, atau kunci beberapa sumber sekaligus.
-- **Urutan scene dan sumber** bisa diseret atau digeser dengan tombol naik dan turun.
-- **Transisi scene lebih halus**, sejak perpindahan pertama.
-- **Windows**: tab Audio memakai panel Streamover Sing dan Streamover Music yang sama dengan versi Mac.
-- **License harian dan mingguan**, selain bulanan, tahunan, dan selamanya.
+## Baru di 1.1.0
+- **Studio Mode**: kanvas tegak dan mendatar sekaligus. TikTok bisa tegak dan YouTube mendatar di waktu yang sama, dan rekamannya jadi dua berkas.
+- **Video sebagai sumber**: MP4, MOV, dan M4V, dengan jeda, ulang, geser waktu, volume, dan kecepatan 0,25x sampai 4x.
+- **Mask dan blend gambar**: Alpha Mask, Multiply, Addition, Subtraction, dan mode blend per sumber.
+- **Efek OBS**: pasang file `.shader`, `.effect`, `.hlsl`, dan LUT `.cube`. Plugin OBS berbentuk program (`.dll`, `.plugin`) tidak didukung.
+- **Popup chat**: jendela chat yang selalu di atas untuk dibaca saat main game. Tidak ikut di rekaman, siaran, atau screenshot, dan bisa dikunci supaya klik mouse menembus ke game.
+- **Update dari dalam aplikasi**: diperiksa saat dibuka, lalu pilih **Update sekarang** atau **Nanti**.
 - Scene dan license dari versi sebelumnya tetap berlaku, tanpa aktivasi ulang.
 
 ## Cara install
-1. macOS: drag "Streamover Studio" ke Applications. Windows: jalankan Setup lalu ikuti langkahnya.
+1. macOS: drag "Streamover Studio" ke Applications. Windows: jalankan Setup lalu ikuti langkahnya. Dari versi sebelumnya: tutup dulu aplikasinya, lalu pasang versi ini di atasnya.
 2. Buka Streamover Studio, klik **Aktifkan**, lalu pilih **Coba gratis 1 hari** atau masukkan license key (XXXX-XXXX-XXXX-XXXX). 1 key = 1 komputer.
    Sebelum aktif, isinya bisa dilihat dan diatur; live, rekam, dan kamera virtual terkunci.
 3. Izinkan kamera, mikrofon, dan rekam layar saat diminta.
@@ -50,3 +49,6 @@ Di tab Audio, channel musik harus memakai sumber **Audio Mac (semua aplikasi)**,
 - Internet untuk aktivasi. Coba gratis dan langganan juga dicek ke server secara berkala; key selamanya tidak.
 - Windows: RAM 8 GB dan kartu grafis Direct3D 10 atau lebih baru. PC lama otomatis memakai mode Ringan.
 - Kamera virtual "Streamover Studio" sudah termasuk. Di Mac: Pengaturan > Kamera Virtual, pasang, lalu izinkan di System Settings.
+- Studio Mode membuat dan mengirim dua gambar sekaligus, jadi butuh kartu grafis. Tanpa kartu grafis gambarnya patah.
+- Popup chat di Windows: pakai mode **Borderless** atau **Windowed Fullscreen** di game. Butuh Windows 10 versi 2004 atau lebih baru supaya tidak ikut tertangkap.
+- Video HEVC di Windows butuh ekstensi video HEVC dari Microsoft.
