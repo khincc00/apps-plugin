@@ -12,13 +12,13 @@ riwayat chat **TikTok** dan **YouTube**, kamera virtual, dan AI yang ikut ngobro
 - `StreamoverStudio-1.0.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
 
 ## Baru di 1.0.0
-- **Sumber yang sama ikut setelannya**: kamera, layar, atau gambar yang ditambahkan lagi langsung memakai warna, LUT, dan cermin yang sudah ada. **Pisahkan** kalau ingin berbeda.
+- **Sumber yang sama ikut setelannya**: kamera, layar, gambar, atau overlay yang ditambahkan lagi langsung memakai warna, LUT, dan cermin yang sudah ada. **Pisahkan** kalau ingin berbeda.
 - **Salin dan tempel** sumber, setelannya saja, atau posisi dan ukurannya saja.
 - **Grup sumber**: pindahkan, sembunyikan, atau kunci beberapa sumber sekaligus.
 - **Urutan scene dan sumber** bisa diseret atau digeser dengan tombol naik dan turun.
 - **Transisi scene lebih halus**, sejak perpindahan pertama.
 - **Windows**: tab Audio memakai panel Streamover Sing dan Streamover Music yang sama dengan versi Mac.
-- **Pilihan license**: coba gratis 1 hari, lalu key 1 hari, 1 minggu, 1 bulan, 1 tahun, atau selamanya.
+- **License harian dan mingguan**, selain bulanan, tahunan, dan selamanya.
 - Scene dan license dari versi sebelumnya tetap berlaku, tanpa aktivasi ulang.
 
 ## Cara install
@@ -28,6 +28,23 @@ riwayat chat **TikTok** dan **YouTube**, kamera virtual, dan AI yang ikut ngobro
 3. Izinkan kamera, mikrofon, dan rekam layar saat diminta.
 4. Pengaturan > Siaran: tambahkan TikTok atau YouTube, isi Server URL dan Stream Key.
 5. Riwayat Chat: isi username TikTok atau @channel YouTube, lalu Sambung.
+
+## Pilihan license
+| Pilihan | Lama |
+|---|---|
+| Coba gratis | 1 hari, sekali per komputer, tanpa key |
+| Harian | 1 hari |
+| Mingguan | 7 hari |
+| Bulanan | 30 hari |
+| Tahunan | 365 hari |
+| Selamanya | tidak habis |
+
+- Masa aktif dihitung sejak key pertama kali diaktifkan. Saat diperpanjang, key-nya tetap sama.
+- Bulanan dan tahunan masih bisa dipakai 3 hari sesudah habis. Harian dan mingguan langsung terkunci.
+- Beli key: [khincreator.com](https://khincreator.com/#contact)
+
+## Musik ikut di rekaman dan siaran
+Di tab Audio, channel musik harus memakai sumber **Audio Mac (semua aplikasi)**, atau **Semua suara PC** di Windows. Ini bawaannya, dan tidak butuh BlackHole atau VB-Cable. Matikan **Headphone** di channel itu supaya suaranya tidak dobel.
 
 ## Kebutuhan
 - Internet untuk aktivasi. Coba gratis dan langganan juga dicek ke server secara berkala; key selamanya tidak.
