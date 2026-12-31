@@ -1,21 +1,27 @@
-# Streamover Studio 1.1.0
+# Streamover Studio 1.2.0
 
 - **Kategori:** App · Video
 - **Platform:** macOS 14.4+ (Apple Silicon) · Windows 10/11 (64-bit)
-- **Download:** [streamover-studio-v1.1.0](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v1.1.0)
+- **Download:** [streamover-studio-v1.2.0](https://github.com/khincc00/apps-plugin/releases/tag/streamover-studio-v1.2.0)
 
 Satu aplikasi untuk live dan rekam: scene dan sumber, mixer dan efek suara, overlay, musik dari request penonton,
 riwayat chat **TikTok** dan **YouTube**, kamera virtual, dan AI yang ikut ngobrol. Semua panel bebas disusun.
 
 ## File installer
-- `StreamoverStudio-1.1.0-macOS.dmg`: signed Developer ID + notarized Apple
-- `StreamoverStudio-1.1.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
+- `StreamoverStudio-1.2.0-macOS.dmg`: signed Developer ID + notarized Apple
+- `StreamoverStudio-1.2.0-Windows-Setup.exe`: installer x64 (belum ditandatangani Authenticode; SmartScreen: More info → Run anyway)
+
+## Baru di 1.2.0
+- **Potong**: potong gambar, video, overlay, atau kamera dengan mengisi pikselnya, atau seret garis tepinya di preview. Ada di panel Visual.
+- **Mask bisa digeser**: posisi dan ukuran mask gambar diatur di preview, dan satu sumber bisa memakai sampai 8 mask.
+- **Garis tepi pas di gambar**: garis sumber selalu mengikuti bentuk gambarnya, tanpa ruang kosong. Kamera baru tampil utuh sesuai bentuknya.
+- Scene dan license dari versi sebelumnya tetap berlaku, tanpa aktivasi ulang. Kalau kembali ke 1.1.0, potongan dan mask yang dibuat di 1.2.0 bisa hilang.
 
 ## Baru di 1.1.0
 - **Studio Mode**: kanvas tegak dan mendatar sekaligus. TikTok bisa tegak dan YouTube mendatar di waktu yang sama, dan rekamannya jadi dua berkas.
 - **Video sebagai sumber**: MP4, MOV, dan M4V, dengan jeda, ulang, geser waktu, volume, dan kecepatan 0,25x sampai 4x.
 - **Mask dan blend gambar**: Alpha Mask, Multiply, Addition, Subtraction, dan mode blend per sumber.
-- **Efek OBS**: pasang file `.shader`, `.effect`, `.hlsl`, dan LUT `.cube`. Plugin OBS berbentuk program (`.dll`, `.plugin`) tidak didukung.
+- **Efek shader**: pasang file `.shader`, `.effect`, `.hlsl`, dan LUT `.cube`. Plugin berbentuk program (`.dll`, `.plugin`) tidak didukung.
 - **Popup chat**: jendela chat yang selalu di atas untuk dibaca saat main game. Tidak ikut di rekaman, siaran, atau screenshot, dan bisa dikunci supaya klik mouse menembus ke game.
 - **Update dari dalam aplikasi**: diperiksa saat dibuka, lalu pilih **Update sekarang** atau **Nanti**.
 - Scene dan license dari versi sebelumnya tetap berlaku, tanpa aktivasi ulang.
